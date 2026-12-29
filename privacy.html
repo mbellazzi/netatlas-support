@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetAtlas — Privacy Policy</title>
+<meta name="description" content="Privacy policy for NetAtlas. No account, no analytics, no tracking; tests run from your device.">
+<style>
+  :root {
+    --ink: #0e1018; --paper: #e9e6df; --muted: #9aa0ae;
+    --gold: #4db8ff; --rule: #262a38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 16px 72px;
+    background: var(--ink); color: var(--paper);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+  header { padding: 72px 0 28px; border-bottom: 1px solid var(--rule); }
+  h1 {
+    font-family: "New York", ui-serif, Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 400;
+    color: var(--gold); margin: 0 0 .4rem;
+  }
+  .date { color: var(--muted); margin: 0; font-size: .95rem; }
+  h2 {
+    font-family: "New York", ui-serif, Georgia, serif;
+    font-weight: 400; font-size: 1.4rem; margin: 2.4rem 0 .5rem;
+  }
+  p { margin: .6rem 0; }
+  ul { margin: .6rem 0; padding-left: 1.3rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--gold); }
+  .lede {
+    margin: 2rem 0; padding: 1.3rem 1.4rem;
+    border: 1px solid var(--rule); border-radius: 14px;
+    background: #141824; font-size: 1.1rem;
+  }
+  .lede p { margin: 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .92rem;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --ink: #fbfaf7; --paper: #1b1d24; --muted: #5d6472;
+            --gold: #0a63c9; --rule: #e2ddd2; }
+    .lede { background: #f3f0e8; }
+  }
+  h3 { font-size: 1.02rem; font-weight: 600; margin: 1.8rem 0 .3rem; }
+  .tag { color: var(--muted); font-size: 1.05rem; margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="date">NetAtlas · Last updated 29 December 2026</p>
+</header>
+
+<div class="lede">
+  <p><strong>NetAtlas does not collect, store or share any personal data.</strong></p>
+</div>
+
+<p>There is no account to create, no analytics, no advertising and no tracking. NetAtlas has no server of its own, so the developer cannot see anything you do in the app.</p>
+
+<h2>What stays on your device</h2>
+<p>The hosts you looked up recently and the addresses you used for Wake on LAN are saved on your device so you can pick them again. They are never sent anywhere, and removing the app removes them.</p>
+
+<h2>What a network test sends, and to whom</h2>
+<p>NetAtlas is a network tool, so running a test means contacting something on the network. Each tool contacts only what it needs to answer your request, directly from your device. As with any internet connection, the service contacted can see your public IP address.</p>
+<table>
+  <tr><th>Tool</th><th>Contacts</th><th>What is sent</th></tr>
+  <tr><td>Ping, Traceroute, Port Scan, HTTP Test, SSL Check, Whois</td><td>The host you enter, and the registries that hold its whois record</td><td>The test itself</td></tr>
+  <tr><td>DNS Lookup, DNS Propagation, Mail Check</td><td>Your DNS server and the public resolvers listed in the app</td><td>The name you are asking about</td></tr>
+  <tr><td>IP Blocklist</td><td>Public DNS blocklists</td><td>The address being checked</td></tr>
+  <tr><td>Overview, Geo IP, Traceroute map</td><td>ipwho.is; api.ipify.org</td><td>The IP address to locate; your own public address is located when you open Overview or run a trace</td></tr>
+  <tr><td>MAC Lookup, LAN Scan on the Mac</td><td>api.macvendors.com</td><td>The first three bytes of a hardware address, which identify only the manufacturer</td></tr>
+  <tr><td>Speed Test</td><td>Cloudflare (speed.cloudflare.com)</td><td>Test data with no content</td></tr>
+  <tr><td>World Latency</td><td>Amazon Web Services regional endpoints</td><td>A connection is opened and closed; nothing else</td></tr>
+  <tr><td>Connection Check</td><td>Your router, 1.1.1.1, 8.8.8.8, captive.apple.com</td><td>Pings and one small web request</td></tr>
+  <tr><td>Maps</td><td>Apple Maps</td><td>The area of the map being shown</td></tr>
+</table>
+<p>These services are operated by others and have their own privacy policies. NetAtlas sends them no identifier, no account and nothing beyond what is in the table.</p>
+
+<h2>Local network</h2>
+<p>LAN Scan, Bonjour Browser and Wake on LAN talk to devices on your own network. What they find is shown to you and is not sent anywhere, apart from the manufacturer lookup described above.</p>
+
+<h2>Location</h2>
+<p>The Wi-Fi tool asks for location permission because Apple requires it before an app may read the name of the Wi-Fi network you are connected to. NetAtlas does not read, store or send your location.</p>
+
+<h2>Children</h2>
+<p>NetAtlas collects no data from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be published at this address with a new date.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:mbellazzi@me.com">mbellazzi@me.com</a></p>
+
+<footer>
+  <p>NetAtlas · <a href="index.html">Support</a></p>
+</footer>
+
+</div>
+</body>
+</html>

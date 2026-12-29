@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetAtlas — Support</title>
+<meta name="description" content="Help and contact for NetAtlas, a network toolkit for iPhone, iPad, Mac and Apple Vision Pro.">
+<style>
+  :root {
+    --ink: #0e1018; --paper: #e9e6df; --muted: #9aa0ae;
+    --gold: #4db8ff; --rule: #262a38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 16px 72px;
+    background: var(--ink); color: var(--paper);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+  header { padding: 72px 0 28px; border-bottom: 1px solid var(--rule); }
+  h1 {
+    font-family: "New York", ui-serif, Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 400;
+    color: var(--gold); margin: 0 0 .4rem;
+  }
+  .date { color: var(--muted); margin: 0; font-size: .95rem; }
+  h2 {
+    font-family: "New York", ui-serif, Georgia, serif;
+    font-weight: 400; font-size: 1.4rem; margin: 2.4rem 0 .5rem;
+  }
+  p { margin: .6rem 0; }
+  ul { margin: .6rem 0; padding-left: 1.3rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--gold); }
+  .lede {
+    margin: 2rem 0; padding: 1.3rem 1.4rem;
+    border: 1px solid var(--rule); border-radius: 14px;
+    background: #141824; font-size: 1.1rem;
+  }
+  .lede p { margin: 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .92rem;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --ink: #fbfaf7; --paper: #1b1d24; --muted: #5d6472;
+            --gold: #0a63c9; --rule: #e2ddd2; }
+    .lede { background: #f3f0e8; }
+  }
+  h3 { font-size: 1.02rem; font-weight: 600; margin: 1.8rem 0 .3rem; }
+  .tag { color: var(--muted); font-size: 1.05rem; margin: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>NetAtlas</h1>
+  <p class="tag">A complete network toolkit for iPhone, iPad, Mac and Apple Vision Pro.</p>
+</header>
+
+<div class="lede">
+  <p>Need help, found a bug, or want to suggest a tool?</p>
+  <p style="margin-top:.5rem"><a href="mailto:mbellazzi@me.com"><strong>mbellazzi@me.com</strong></a></p>
+  <p style="margin-top:.5rem; color:var(--muted); font-size:.92rem">I read every message and usually reply within a few days.</p>
+</div>
+
+<h2>Common questions</h2>
+
+<h3>Why does NetAtlas ask to find devices on my local network?</h3>
+<p>LAN Scan, Bonjour Browser and Wake on LAN talk to devices on your own network, and the system asks your permission before any app may do that. If you decline, those three tools find nothing; everything else still works. You can change the answer in Settings, under Privacy &amp; Security, Local Network.</p>
+
+<h3>Why does the Wi-Fi tool ask for my location?</h3>
+<p>Apple treats the name of a Wi-Fi network as location information, so an app must hold location permission before it may read it. NetAtlas uses the permission for that one purpose. It never reads, stores or sends where you are.</p>
+
+<h3>Why can't I see nearby Wi-Fi networks or signal strength on my iPhone?</h3>
+<p>iPhone, iPad and Apple Vision Pro do not make that information available to apps. On the Mac, NetAtlas shows nearby networks, channels and signal strength.</p>
+
+<h3>Why are there no MAC addresses or device makers in LAN Scan on my iPhone?</h3>
+<p>For the same reason: only the Mac lets an app read hardware addresses of other devices. On the Mac you may also need to allow NetAtlas under System Settings, Privacy &amp; Security, Local Network.</p>
+
+<h3>Ping or Traceroute shows no answer from a host</h3>
+<p>Many servers and routers are set up to ignore ping. A hop that does not answer in Traceroute is normal as long as later hops do.</p>
+
+<h3>How much data does the Speed Test use?</h3>
+<p>It depends on your line: roughly 100 MB at 50 Mbps, and more than 1 GB on a gigabit connection. Avoid it on a metered mobile plan.</p>
+
+<h3>The map pins in DNS Propagation are not where the answer came from</h3>
+<p>Pins show where each resolver's operator is based. Global networks such as Cloudflare and Google answer from the site nearest to you.</p>
+
+<h3>Is it all right to scan any network?</h3>
+<p>Scan only networks and hosts you own or have permission to test.</p>
+
+<h3>Which devices does it run on?</h3>
+<p>iPhone and iPad running iOS or iPadOS 26 or later, Mac running macOS 15 or later, and Apple Vision Pro running visionOS 26 or later. The app is free on all of them.</p>
+
+<footer>
+  <p>NetAtlas · <a href="privacy.html">Privacy policy</a> · <a href="mailto:mbellazzi@me.com">mbellazzi@me.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
